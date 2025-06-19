@@ -1,1 +1,1 @@
-![settings-view,actions](assets/images/settings-view,actions.png)
+![image](https://github.com/user-attachments/assets/52a579b5-fbfd-4c5c-9dcc-412485998be7)
